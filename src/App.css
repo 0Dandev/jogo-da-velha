@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap');
+
+body {
+  font-family: 'Nunito', Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  margin: 0;
+  display: flex;
+  place-items: center;
+  justify-content: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #f0f4f8;
+  color: #333;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+}
+
+.scoreboard {
+  margin-bottom: 5px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #555;
+}
+
+.status {
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.board-row:after {
+  clear: both;
+  content: '';
+  display: table;
+}
+
+.square {
+  background: #fff;
+  border: 1px solid #ccc;
+  float: left;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 40px;
+  height: 40px;
+  width: 40px;
+  margin-right: -1px;
+  margin-top: -1px;
+  padding: 0;
+  text-align: center;
+  border-radius: 6px;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.05);
+  transition: all 0.2s ease;
+}
+
+.square:hover {
+  &:not(.player-X):not(.player-O) {
+    background: #f7f7f7;
+    cursor: pointer;
+    transform: scale(1.05);
+    box-shadow: 4px 4px 10px rgba(0,0,0,0.1);
+  }
+}
+
+.player-X {
+  color: #E57373;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+.player-O {
+  color: #64B5F6;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+.restart-button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  background-color: #fff;
+  color: #333;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: all 0.2s ease;
+}
+
+.restart-button:hover {
+  background-color: #f9f9f9;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  transform: translateY(-1px);
+}
